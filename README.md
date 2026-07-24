@@ -1,4 +1,4 @@
-## Hi there 👋
+## Olá Mundo! Eu sou o Hamilton Costa, estudante de Engenharia de Software.👋
 
 
 **HamiltonCosta/HamiltonCosta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 
+<div>
+  <a href="https://beacons.ai/hamiltoncosta">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=hamiltoncosta&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github=readme-stats.vercel.app/api/top-langs/?username=hamiltoncosta&layout=compact&langs_count=16&theme=dracula">
+</div>
